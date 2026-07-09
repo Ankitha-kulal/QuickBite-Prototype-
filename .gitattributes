@@ -1,0 +1,2 @@
+# LF everywhere: files are mounted into Linux containers and Makefile recipes need it.
+* text=auto eol=lf
